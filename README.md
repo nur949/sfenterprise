@@ -30,5 +30,3 @@ Change the seeded admin password after the first login.
 ## Not in this repository
 
 `.env`, databases and dumps, uploaded files, CVs and dealer documents, and backups are kept out of git on purpose. Production secrets live only in the server's `.env`.
-
-Developed by Fara IT Fusion Ltd.
