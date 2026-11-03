@@ -1,0 +1,44 @@
+/vendor
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/.phpunit.cache
+.phpunit.result.cache
+/auth.json
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+
+# Secrets and environment
+.env
+.env.backup
+.env.production
+*.pem
+*.key
+
+# Data: databases, dumps, backups, uploads and private files (CVs, dealer documents)
+*.sqlite
+*.sqlite-journal
+*.sql
+*.sql.gz
+/backups
+/database/*.sqlite
+/public/uploads/*
+!/public/uploads/seed/
+
+# Internal notes with hosting accounts, and one-off dev tooling
+/CLAUDE.md
+/scripts/patches
+error_log
+
+# One-off seeder with bank account numbers (already applied on live)
+/database/seeders/BankPaymentSeeder.php
