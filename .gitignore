@@ -42,3 +42,13 @@ error_log
 
 # One-off seeder with bank account numbers (already applied on live)
 /database/seeders/BankPaymentSeeder.php
+.env.*
+!.env.example
+node_modules/
+vendor/
+/public/build/
+*.zip
+*.tar.gz
+*.log
+.DS_Store
+Thumbs.db
